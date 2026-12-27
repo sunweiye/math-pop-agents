@@ -1,0 +1,4 @@
+interface:
+  display_name: "MATH-POP Handoff"
+  short_description: "Track each role's work, evidence, issues and next steps"
+  default_prompt: "Use $math-pop-handoff to record this assignment, verify actual changes and results, link unresolved issues and identify the next owner."

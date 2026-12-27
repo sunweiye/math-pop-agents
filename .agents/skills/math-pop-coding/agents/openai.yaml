@@ -1,0 +1,4 @@
+interface:
+  display_name: "MATH-POP Coding"
+  short_description: "Build and verify the Vue game, tooling and offline app"
+  default_prompt: "Use $math-pop-coding. Apply the project conventions to this implementation or review."

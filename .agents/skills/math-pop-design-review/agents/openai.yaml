@@ -1,0 +1,4 @@
+interface:
+  display_name: "MATH-POP Design review"
+  short_description: "Present visual choices and confirm the complete interface"
+  default_prompt: "Use $math-pop-design-review. Guide the user through preferences, visible options, revisions and final review."

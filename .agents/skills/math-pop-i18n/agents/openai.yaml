@@ -1,0 +1,4 @@
+interface:
+  display_name: "MATH-POP Localization"
+  short_description: "Select locales, separate catalogs and verify offline copy"
+  default_prompt: "Use $math-pop-i18n. Check language selection, number formatting and offline translations."
